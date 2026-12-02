@@ -4,8 +4,8 @@
   "firstLevel": 10,
   "tierPoints": 5,
   "rows": 7,
-  "clientBuild": "1.60.1.71091",
-  "hotfix": "2026-11-23",
+  "clientBuild": "1.60.1.71139",
+  "hotfix": "2026-12-01",
   "rule": "51 points at level 60, one point per level from 10. Five points already in a tree open the next row. A linked talent must be at full rank."
  },
  "classes": [
@@ -1175,15 +1175,18 @@
        "col": 3,
        "max": 1,
        "ranks": [
-        "Swear an Oath to protect target ally for 5 min, increasing the healing of your Holy Light, Flash of Light, and Holy Shock on them. Only one Oath of Light may be sworn by the Paladin at any one time."
+        "Swear an Oath to protect target ally for 1 hour, increasing the healing of your Holy Light on them by up to 400, your Flash of Light by up to 115, and your Holy Shock by up to 230. Only one Oath of Light may be sworn by the Paladin at any one time."
        ],
        "status": "new",
        "cost": "8% of base mana | 40 yd range | Instant",
+       "note": "Nov 25 hotfix: duration is 1 hour (was 5 min). The added healing scales with level; 400, 115, and 230 are the level-60 tooltip figures.",
        "src": [
         "https://wowforevertalents.com/patch-notes/",
         "https://www.wowhead.com/forever/news/massive-talent-tree-changes-to-druids-and-paladins-class-tuning-for-wow-forever-383670",
         "https://wowforevertalents.com/paladin/",
-        "https://news.blizzard.com/en-us/article/24303313/world-of-warcraft-forever-deep-dive-panel-recap"
+        "https://news.blizzard.com/en-us/article/24303313/world-of-warcraft-forever-deep-dive-panel-recap",
+        "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-1-2026",
+        "https://wowfdb.com/talents/paladin/"
        ]
       },
       {
@@ -7425,21 +7428,23 @@
      "talents": [
       {
        "id": "improved-wrath",
-       "name": "Improved Wrath",
+       "name": "Starlight Wrath",
        "row": 1,
        "col": 2,
        "max": 5,
        "ranks": [
-        "Reduces the cast time of your Wrath spell by 0.1 sec and its Mana cost by 10%.",
-        "Reduces the cast time of your Wrath spell by 0.2 sec and its Mana cost by 20%.",
-        "Reduces the cast time of your Wrath spell by 0.3 sec and its Mana cost by 30%.",
-        "Reduces the cast time of your Wrath spell by 0.4 sec and its Mana cost by 40%.",
-        "Reduces the cast time of your Wrath spell by 0.5 sec and its Mana cost by 50%."
+        "Reduces the cast time of your Wrath and Starfire spells by 0.1 sec and the Mana cost of your Wrath spell by 10%.",
+        "Reduces the cast time of your Wrath and Starfire spells by 0.2 sec and the Mana cost of your Wrath spell by 20%.",
+        "Reduces the cast time of your Wrath and Starfire spells by 0.3 sec and the Mana cost of your Wrath spell by 30%.",
+        "Reduces the cast time of your Wrath and Starfire spells by 0.4 sec and the Mana cost of your Wrath spell by 40%.",
+        "Reduces the cast time of your Wrath and Starfire spells by 0.5 sec and the Mana cost of your Wrath spell by 50%."
        ],
        "status": "changed",
        "src": [
         "https://wowforevertalents.com/druid/",
-        "https://news.blizzard.com/en-us/article/24301515/world-of-warcraft-forever-class-deep-dives-hunter-and-druid"
+        "https://news.blizzard.com/en-us/article/24301515/world-of-warcraft-forever-class-deep-dives-hunter-and-druid",
+        "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-1-2026",
+        "https://wowfdb.com/talents/druid/"
        ]
       },
       {
@@ -7482,18 +7487,20 @@
       },
       {
        "id": "improved-moonfire",
-       "name": "Improved Moonfire",
+       "name": "Moon and Stars",
        "row": 2,
        "col": 2,
        "max": 2,
        "ranks": [
-        "Increases the damage and critical strike chance of your Moonfire spell by 5%.",
-        "Increases the damage and critical strike chance of your Moonfire spell by 10%."
+        "Increases the damage and critical strike chance of your Moonfire spell by 5% and gives your Starfire spell a 50% chance not to lose casting time from taking damage.",
+        "Increases the damage and critical strike chance of your Moonfire spell by 10% and gives your Starfire spell a 100% chance not to lose casting time from taking damage."
        ],
        "status": "changed",
        "src": [
         "https://wowforevertalents.com/druid/",
-        "https://news.blizzard.com/en-us/article/24301515/world-of-warcraft-forever-class-deep-dives-hunter-and-druid"
+        "https://news.blizzard.com/en-us/article/24301515/world-of-warcraft-forever-class-deep-dives-hunter-and-druid",
+        "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-1-2026",
+        "https://wowfdb.com/talents/druid/"
        ]
       },
       {
@@ -7602,18 +7609,17 @@
        "name": "Improved Starfire",
        "row": 4,
        "col": 3,
-       "max": 5,
+       "max": 2,
        "ranks": [
-        "Reduces the cast time of Starfire by 0.1 sec and Starfire has a 3% chance to stun its target for 3 sec.",
-        "Reduces the cast time of Starfire by 0.2 sec and Starfire has a 6% chance to stun its target for 3 sec.",
-        "Reduces the cast time of Starfire by 0.3 sec and Starfire has a 9% chance to stun its target for 3 sec.",
-        "Reduces the cast time of Starfire by 0.4 sec and Starfire has a 12% chance to stun its target for 3 sec.",
-        "Reduces the cast time of Starfire by 0.5 sec and Starfire has a 15% chance to stun its target for 3 sec."
+        "Your Starfire spell has a 8% chance to stun its target for 3 sec.",
+        "Your Starfire spell has a 15% chance to stun its target for 3 sec."
        ],
        "status": "changed",
        "src": [
         "https://wowforevertalents.com/druid/",
-        "https://news.blizzard.com/en-us/article/24301515/world-of-warcraft-forever-class-deep-dives-hunter-and-druid"
+        "https://news.blizzard.com/en-us/article/24301515/world-of-warcraft-forever-class-deep-dives-hunter-and-druid",
+        "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-1-2026",
+        "https://wowfdb.com/talents/druid/"
        ]
       },
       {
@@ -7654,33 +7660,37 @@
        "col": 3,
        "max": 3,
        "ranks": [
-        "Your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.17 sec. Stores up to 4 charges. Lasts 15 sec.",
-        "Your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.33 sec. Stores up to 4 charges. Lasts 15 sec.",
-        "Your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.50 sec. Stores up to 4 charges. Lasts 15 sec."
+        "Increases the critical strike chance of your Wrath spell by 7%, and your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.17 sec. Stores up to 4 charges. Lasts 15 sec.",
+        "Increases the critical strike chance of your Wrath spell by 13%, and your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.33 sec. Stores up to 4 charges. Lasts 15 sec.",
+        "Increases the critical strike chance of your Wrath spell by 20%, and your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.50 sec. Stores up to 4 charges. Lasts 15 sec."
        ],
        "status": "new",
        "src": [
         "https://wowforevertalents.com/druid/",
-        "https://news.blizzard.com/en-us/article/24301515/world-of-warcraft-forever-class-deep-dives-hunter-and-druid"
+        "https://news.blizzard.com/en-us/article/24301515/world-of-warcraft-forever-class-deep-dives-hunter-and-druid",
+        "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-1-2026",
+        "https://wowfdb.com/talents/druid/"
        ]
       },
       {
-       "id": "moonfury",
-       "name": "Moonfury",
+       "id": "dreamstate",
+       "name": "Dreamstate",
        "row": 6,
        "col": 2,
        "max": 5,
        "ranks": [
-        "Increases the damage done by your Arcane and Nature spells by 2%.",
-        "Increases the damage done by your Arcane and Nature spells by 4%.",
-        "Increases the damage done by your Arcane and Nature spells by 6%.",
-        "Increases the damage done by your Arcane and Nature spells by 8%.",
-        "Increases the damage done by your Arcane and Nature spells by 10%."
+        "When you cast Innervate on a target other than yourself, you gain 20% of the effect as well.",
+        "When you cast Innervate on a target other than yourself, you gain 40% of the effect as well.",
+        "When you cast Innervate on a target other than yourself, you gain 60% of the effect as well.",
+        "When you cast Innervate on a target other than yourself, you gain 80% of the effect as well.",
+        "When you cast Innervate on a target other than yourself, you gain 100% of the effect as well."
        ],
-       "status": "changed",
+       "status": "new",
        "src": [
         "https://wowforevertalents.com/druid/",
-        "https://news.blizzard.com/en-us/article/24301515/world-of-warcraft-forever-class-deep-dives-hunter-and-druid"
+        "https://foreverdb.net/spell/408258",
+        "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-1-2026",
+        "https://wowfdb.com/talents/druid/"
        ]
       },
       {
@@ -7690,7 +7700,7 @@
        "col": 2,
        "max": 1,
        "ranks": [
-        "Shapeshift into Moonkin Form, increasing Omen of Clarity's chance to trigger by 100%, Armor contribution from items by 360%, and all party or raid members within 45 yards have their Critical Strike chance increased by 3%. Also protects the caster from Polymorph effects and prevents the use of healing spells. The act of shapeshifting frees the caster of Polymorph and Movement Impairing effects."
+        "Shapeshift into Moonkin Form, increasing Arcane and Nature damage done by 10%, Omen of Clarity's chance to trigger by 100%, Armor contribution from items by 360%, and all party or raid members within 45 yards have their Critical Strike chance increased by 3%. Also protects the caster from Polymorph effects and prevents the use of healing spells. The act of shapeshifting frees the caster of Polymorph and Movement Impairing effects."
        ],
        "status": "changed",
        "cost": "35% of base mana | Instant",
@@ -7699,7 +7709,9 @@
         "https://wowforevertalents.com/patch-notes/",
         "https://www.wowhead.com/forever/news/massive-talent-tree-changes-to-druids-and-paladins-class-tuning-for-wow-forever-383670",
         "https://wowforevertalents.com/druid/",
-        "https://news.blizzard.com/en-us/article/24301515/world-of-warcraft-forever-class-deep-dives-hunter-and-druid"
+        "https://news.blizzard.com/en-us/article/24301515/world-of-warcraft-forever-class-deep-dives-hunter-and-druid",
+        "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-1-2026",
+        "https://wowfdb.com/talents/druid/"
        ]
       }
      ]
