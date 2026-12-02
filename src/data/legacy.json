@@ -1167,14 +1167,15 @@
    "tree": "Resourcefulness",
    "maxRanks": 5,
    "column": 1,
-   "effect": "Less durability loss",
+   "effect": "8/16/24/32/40% less durability loss on death",
    "extraPrereq": null,
    "confidence": "confirmed",
    "sources": [
     "https://wowfdb.com/legacy",
     "https://foreverdb.net/legacy",
     "https://wago.tools/db2/Spell?build=1.60.1.70755",
-    "https://wowforeverbuilds.com/changes"
+    "https://wowforeverbuilds.com/changes",
+    "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-1-2026"
    ]
   },
   {
