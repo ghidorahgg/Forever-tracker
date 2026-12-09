@@ -4,8 +4,8 @@
   "firstLevel": 10,
   "tierPoints": 5,
   "rows": 7,
-  "clientBuild": "1.60.1.71139",
-  "hotfix": "2026-12-01",
+  "clientBuild": "1.60.1.71346",
+  "hotfix": "2026-12-08",
   "rule": "51 points at level 60, one point per level from 10. Five points already in a tree open the next row. A linked talent must be at full rank."
  },
  "classes": [
@@ -1175,18 +1175,20 @@
        "col": 3,
        "max": 1,
        "ranks": [
-        "Swear an Oath to protect target ally for 1 hour, increasing the healing of your Holy Light on them by up to 400, your Flash of Light by up to 115, and your Holy Shock by up to 230. Only one Oath of Light may be sworn by the Paladin at any one time."
+        "Swear an Oath to protect target ally for 1 hour, increasing the healing of your Holy Light on them by up to 600, your Flash of Light by up to 175, and your Holy Shock by up to 345. Only one Oath of Light may be sworn by the Paladin at any one time."
        ],
        "status": "new",
        "cost": "8% of base mana | 40 yd range | Instant",
-       "note": "Nov 25 hotfix: duration is 1 hour (was 5 min). The added healing scales with level; 400, 115, and 230 are the level-60 tooltip figures.",
+       "note": "Nov 25 hotfix: duration is 1 hour (was 5 min). Dec 7 hotfix: the added healing is about 50% higher. It still scales with level; 600, 175, and 345 are the level-60 tooltip figures.",
        "src": [
         "https://wowforevertalents.com/patch-notes/",
         "https://www.wowhead.com/forever/news/massive-talent-tree-changes-to-druids-and-paladins-class-tuning-for-wow-forever-383670",
         "https://wowforevertalents.com/paladin/",
         "https://news.blizzard.com/en-us/article/24303313/world-of-warcraft-forever-deep-dive-panel-recap",
         "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-1-2026",
-        "https://wowfdb.com/talents/paladin/"
+        "https://wowfdb.com/talents/paladin/",
+        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-8-2026",
+        "https://wago.tools/db2/Spell?build=1.60.1.71346&filter[ID]=exact:1328548"
        ]
       },
       {
@@ -1214,13 +1216,15 @@
        "col": 2,
        "max": 1,
        "ranks": [
-        "Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 110 to 118 healing to an ally."
+        "Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 132 to 142 healing to an ally."
        ],
        "status": "changed",
        "cost": "160 Mana | Enemy: 20 yd range | Friendly: 40 yd range | Instant | 10 sec cooldown",
        "src": [
         "https://wowforevertalents.com/paladin/",
-        "https://news.blizzard.com/en-us/article/24303313/world-of-warcraft-forever-deep-dive-panel-recap"
+        "https://news.blizzard.com/en-us/article/24303313/world-of-warcraft-forever-deep-dive-panel-recap",
+        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-8-2026",
+        "https://wago.tools/db2/Spell?build=1.60.1.71346&filter[ID]=exact:1311606"
        ]
       },
       {
@@ -1468,16 +1472,18 @@
        "col": 2,
        "max": 3,
        "ranks": [
-        "While Righteous Fury is active, all damage taken is reduced by 3%.",
-        "While Righteous Fury is active, all damage taken is reduced by 6%.",
-        "While Righteous Fury is active, all damage taken is reduced by 9%."
+        "While Righteous Fury is active, all damage taken is reduced by 4%.",
+        "While Righteous Fury is active, all damage taken is reduced by 8%.",
+        "While Righteous Fury is active, all damage taken is reduced by 12%."
        ],
        "status": "changed",
        "src": [
         "https://wowforevertalents.com/patch-notes/",
         "https://www.wowhead.com/forever/news/massive-talent-tree-changes-to-druids-and-paladins-class-tuning-for-wow-forever-383670",
         "https://wowforevertalents.com/paladin/",
-        "https://news.blizzard.com/en-us/article/24303313/world-of-warcraft-forever-deep-dive-panel-recap"
+        "https://news.blizzard.com/en-us/article/24303313/world-of-warcraft-forever-deep-dive-panel-recap",
+        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-8-2026",
+        "https://wago.tools/db2/Spell?build=1.60.1.71346&filter[ID]=exact:20468"
        ]
       },
       {
@@ -2089,15 +2095,17 @@
        "col": 4,
        "max": 1,
        "ranks": [
-        "Command a hawk to dive-bomb your targeted enemy, dealing 32 plus 5% of your Ranged Attack Power Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot."
+        "Command a hawk to dive-bomb your targeted enemy, dealing 24 plus 4% of your Ranged Attack Power Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot."
        ],
        "status": "new",
        "cost": "11% of base mana | 35 yd range | Instant | 6 sec cooldown",
-       "note": "Nov 10 hotfix: the Hawk's melee damage is about 80% higher. The dive-bomb damage in this tooltip is unchanged.",
+       "note": "Dec 4 hotfix reduced Summon Hawk damage, and the Dec 8 hotfix corrected an over-reduction. This dive-bomb line is 24 plus 4% of Ranged Attack Power (was 32 plus 5%). The Nov 10 melee-damage increase is separate from this number.",
        "src": [
         "https://wowforevertalents.com/hunter/",
         "https://news.blizzard.com/en-us/article/24301515/world-of-warcraft-forever-class-deep-dives-hunter-and-druid",
-        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-10-2026"
+        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-10-2026",
+        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-8-2026",
+        "https://wago.tools/db2/Spell?build=1.60.1.71346&filter[ID]=exact:1293241"
        ]
       },
       {
@@ -2332,12 +2340,15 @@
        "col": 4,
        "max": 1,
        "ranks": [
-        "You deal 20% increased damage with all attacks while you do not have an active pet."
+        "You deal 15% increased damage with all attacks while you do not have an active pet."
        ],
        "status": "new",
        "src": [
         "https://wowforevertalents.com/hunter/",
-        "https://news.blizzard.com/en-us/article/24301515/world-of-warcraft-forever-class-deep-dives-hunter-and-druid"
+        "https://news.blizzard.com/en-us/article/24301515/world-of-warcraft-forever-class-deep-dives-hunter-and-druid",
+        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-8-2026",
+        "https://wago.tools/db2/Spell?build=1.60.1.71346&filter[ID]=exact:415370",
+        "https://wowfdb.com/talents/hunter/"
        ]
       },
       {
@@ -2347,7 +2358,7 @@
        "col": 2,
        "max": 1,
        "ranks": [
-        "Increases the Ranged Attack Power of party or raid members within 45 yds by 20."
+        "Increases the Ranged Attack Power of party or raid members within 45 yds by 15."
        ],
        "status": "changed",
        "cost": "180 Mana | Instant",
@@ -2359,7 +2370,9 @@
         "https://wowfdb.com/talents/hunter/",
         "https://www.wowhead.com/forever/news/wow-forever-official-development-notes-and-class-tuning-383704",
         "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-november-2/2360696/9",
-        "https://wago.tools/db2/Spell?build=1.60.1.70755"
+        "https://wago.tools/db2/Spell?build=1.60.1.70755",
+        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-8-2026",
+        "https://wago.tools/db2/Spell?build=1.60.1.71346&filter[ID]=exact:1299346"
        ]
       },
       {
@@ -2729,13 +2742,16 @@
        "col": 4,
        "max": 1,
        "ranks": [
-        "A powerful kick that deals 100% melee weapon damage and increases movement speed by 30% for 3 sec."
+        "A powerful kick that deals 100% melee weapon damage and increases movement speed by 30% for 3 sec. Strider Kick shares its cooldown with Aimed Shot and Multi-Shot."
        ],
        "status": "new",
        "cost": "5.81% of base mana | Melee Range | Instant | 8 sec cooldown",
        "src": [
         "https://wowforevertalents.com/hunter/",
-        "https://news.blizzard.com/en-us/article/24301515/world-of-warcraft-forever-class-deep-dives-hunter-and-druid"
+        "https://news.blizzard.com/en-us/article/24301515/world-of-warcraft-forever-class-deep-dives-hunter-and-druid",
+        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-8-2026",
+        "https://wago.tools/db2/Spell?build=1.60.1.71346&filter[ID]=exact:1317257",
+        "https://wowfdb.com/talents/hunter/"
        ]
       },
       {
@@ -3081,7 +3097,7 @@
        "col": 2,
        "max": 1,
        "ranks": [
-        "Instantly attacks with both weapons for 90% weapon damage plus an additional 40 with each weapon. Damage increased by 20% against Poisoned targets. Awards 2 Combo Points."
+        "Instantly attacks with both weapons for 100% weapon damage plus an additional 44 with each weapon. Damage increased by 50% against Poisoned targets. Awards 2 Combo Points."
        ],
        "status": "new",
        "cost": "60 Energy | Melee Range | Instant | Requires Daggers",
@@ -3090,7 +3106,9 @@
         "https://news.blizzard.com/en-us/article/24310968/world-of-warcraft-forever-class-deep-dives-rogue-and-warlock",
         "https://wowfdb.com/talents/rogue/",
         "https://www.wowhead.com/forever/news/wow-forever-official-development-notes-and-class-tuning-383704",
-        "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-november-2/2360696/9"
+        "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-november-2/2360696/9",
+        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-8-2026",
+        "https://wago.tools/db2/Spell?build=1.60.1.71346&filter[ID]=exact:399956"
        ],
        "req": "venom"
       }
@@ -3327,9 +3345,9 @@
        "col": 4,
        "max": 3,
        "ranks": [
-        "Increases the damage of your Sinister Strike and Eviscerate abilities by 5%.",
         "Increases the damage of your Sinister Strike and Eviscerate abilities by 10%.",
-        "Increases the damage of your Sinister Strike and Eviscerate abilities by 15%."
+        "Increases the damage of your Sinister Strike and Eviscerate abilities by 20%.",
+        "Increases the damage of your Sinister Strike and Eviscerate abilities by 30%."
        ],
        "status": "changed",
        "src": [
@@ -3337,7 +3355,9 @@
         "https://news.blizzard.com/en-us/article/24310968/world-of-warcraft-forever-class-deep-dives-rogue-and-warlock",
         "https://wowfdb.com/talents/rogue/",
         "https://www.wowhead.com/forever/news/wow-forever-official-development-notes-and-class-tuning-383704",
-        "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-november-2/2360696/9"
+        "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-november-2/2360696/9",
+        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-8-2026",
+        "https://wago.tools/db2/Spell?build=1.60.1.71346&filter[ID]=exact:18427"
        ]
       },
       {
@@ -3724,7 +3744,7 @@
        "col": 3,
        "max": 1,
        "ranks": [
-        "An instant strike that deals 100% weapon damage (145% if a Dagger is equipped) and causes the target to take 15% increased Rupture and Garrote damage from the Rogue. Lasts 15 sec. Awards 1 Combo Point."
+        "An instant strike that deals 145% weapon damage (210% if a Dagger is equipped) and causes the target to take 40% increased Rupture and Garrote damage from the Rogue. Lasts 15 sec. Awards 1 Combo Point."
        ],
        "status": "changed",
        "req": "serrated-blades",
@@ -3734,7 +3754,9 @@
         "https://news.blizzard.com/en-us/article/24310968/world-of-warcraft-forever-class-deep-dives-rogue-and-warlock",
         "https://wowfdb.com/talents/rogue/",
         "https://www.wowhead.com/forever/news/wow-forever-official-development-notes-and-class-tuning-383704",
-        "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-november-2/2360696/9"
+        "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-november-2/2360696/9",
+        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-8-2026",
+        "https://wago.tools/db2/Spell?build=1.60.1.71346&filter[ID]=exact:16511"
        ]
       },
       {
@@ -3744,17 +3766,19 @@
        "col": 3,
        "max": 5,
        "ranks": [
-        "Grants your Shank ability a 20% chance to add 2 Combo Points to the target.",
-        "Grants your Shank ability a 40% chance to add 2 Combo Points to the target.",
-        "Grants your Shank ability a 60% chance to add 2 Combo Points to the target.",
-        "Grants your Shank ability a 80% chance to add 2 Combo Points to the target.",
-        "Grants your Shank ability a 100% chance to add 2 Combo Points to the target."
+        "Grants your Shank ability a 20% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy.",
+        "Grants your Shank ability a 40% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy.",
+        "Grants your Shank ability a 60% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy.",
+        "Grants your Shank ability a 80% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy.",
+        "Grants your Shank ability a 100% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy."
        ],
        "status": "new",
        "src": [
         "https://wowfdb.com/talents/rogue/",
         "https://www.wowhead.com/forever/news/wow-forever-official-development-notes-and-class-tuning-383704",
-        "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-november-2/2360696/9"
+        "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-november-2/2360696/9",
+        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-8-2026",
+        "https://wago.tools/db2/Spell?build=1.60.1.71346&filter[ID]=exact:1329286"
        ]
       },
       {
@@ -4529,14 +4553,18 @@
        "col": 4,
        "max": 2,
        "ranks": [
-        "Each instance of damage of Mind Flay deals 10% more damage than its previous instance of damage.",
-        "Each instance of damage of Mind Flay deals 20% more damage than its previous instance of damage."
+        "Each instance of damage of Mind Flay deals 18% more damage than its previous instance of damage.",
+        "Each instance of damage of Mind Flay deals 35% more damage than its previous instance of damage."
        ],
        "status": "new",
        "req": "mind-flay",
+       "note": "Dec 7 hotfix notes say 18/25%. Client build 1.60.1.71346 and wowfdb show 18% and 35%.",
        "src": [
         "https://wowforevertalents.com/priest/",
-        "https://news.blizzard.com/en-us/article/24301514/world-of-warcraft-forever-class-deep-dives-priest-and-warrior"
+        "https://news.blizzard.com/en-us/article/24301514/world-of-warcraft-forever-class-deep-dives-priest-and-warrior",
+        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-8-2026",
+        "https://wago.tools/db2/Spell?build=1.60.1.71346&filter[ID]=exact:1225139",
+        "https://wowfdb.com/talents/priest/"
        ]
       },
       {
@@ -4583,14 +4611,17 @@
        "col": 3,
        "max": 3,
        "ranks": [
-        "Your Shadow damage spells have a 33% chance to increase the Shadow damage the target takes from you by 2% for 15 sec, stacking up to 5 times.",
-        "Your Shadow damage spells have a 67% chance to increase the Shadow damage the target takes from you by 2% for 15 sec, stacking up to 5 times.",
-        "Your Shadow damage spells have a 100% chance to increase the Shadow damage the target takes from you by 2% for 15 sec, stacking up to 5 times."
+        "Your Shadow damage spells have a 33% chance to increase the Shadow damage the target takes from you by 3% for 15 sec, stacking up to 5 times.",
+        "Your Shadow damage spells have a 67% chance to increase the Shadow damage the target takes from you by 3% for 15 sec, stacking up to 5 times.",
+        "Your Shadow damage spells have a 100% chance to increase the Shadow damage the target takes from you by 3% for 15 sec, stacking up to 5 times."
        ],
        "status": "changed",
        "src": [
         "https://wowforevertalents.com/priest/",
-        "https://news.blizzard.com/en-us/article/24301514/world-of-warcraft-forever-class-deep-dives-priest-and-warrior"
+        "https://news.blizzard.com/en-us/article/24301514/world-of-warcraft-forever-class-deep-dives-priest-and-warrior",
+        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-8-2026",
+        "https://wago.tools/db2/Spell?build=1.60.1.71346&filter[ID]=exact:15258",
+        "https://wowfdb.com/talents/priest/"
        ]
       },
       {
@@ -4916,14 +4947,16 @@
        "col": 2,
        "max": 1,
        "ranks": [
-        "Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by 5%."
+        "Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by 5% and reduces their Mana cost by 50%."
        ],
        "status": "new",
        "src": [
         "https://wowfdb.com/talents/shaman/",
         "https://www.wowhead.com/forever/news/wow-forever-official-development-notes-and-class-tuning-383704",
         "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-november-2/2360696/9",
-        "https://wago.tools/db2/Spell?build=1.60.1.70755"
+        "https://wago.tools/db2/Spell?build=1.60.1.70755",
+        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-8-2026",
+        "https://wago.tools/db2/Spell?build=1.60.1.71346&filter[ID]=exact:16120"
        ]
       },
       {
@@ -4979,14 +5012,16 @@
        ],
        "status": "changed",
        "req": "call-of-thunder",
-       "cost": "Instant | 3 min cooldown",
+       "cost": "Instant | 2 min cooldown",
        "src": [
         "https://wowforevertalents.com/shaman/",
         "https://news.blizzard.com/en-us/article/24302097/world-of-warcraft-forever-class-deep-dives-mage-and-shaman",
         "https://wowfdb.com/talents/shaman/",
         "https://www.wowhead.com/forever/news/wow-forever-official-development-notes-and-class-tuning-383704",
         "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-november-2/2360696/9",
-        "https://wago.tools/db2/Spell?build=1.60.1.70755"
+        "https://wago.tools/db2/Spell?build=1.60.1.70755",
+        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-8-2026",
+        "https://wago.tools/db2/Spell?build=1.60.1.71346&filter[ID]=exact:16166"
        ]
       }
      ]
@@ -5282,18 +5317,20 @@
        "col": 3,
        "max": 5,
        "ranks": [
-        "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec.",
-        "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec.",
-        "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec.",
-        "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec.",
-        "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec."
+        "Increases your chance to hit with spells by 1%, and when you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 3%. Stacks up to 5 times. Lasts 30 sec.",
+        "Increases your chance to hit with spells by 3%, and when you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 6%. Stacks up to 5 times. Lasts 30 sec.",
+        "Increases your chance to hit with spells by 5%, and when you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 9%. Stacks up to 5 times. Lasts 30 sec.",
+        "Increases your chance to hit with spells by 7%, and when you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 12%. Stacks up to 5 times. Lasts 30 sec.",
+        "Increases your chance to hit with spells by 9%, and when you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 15%. Stacks up to 5 times. Lasts 30 sec."
        ],
        "status": "new",
-       "note": "Nov 10 hotfix: every rank reduces cast time and Mana cost by 20% per stack (was 4/8/12/16/20%). It activates about 6/7/8/9/10 times per minute by rank (was 20 at every rank). The tooltip shows that chance from main-hand weapon speed. With 5 points, a 3.6 speed weapon reads 60% and a 2.0 speed weapon reads 33%.",
+       "note": "Dec 7 hotfix: each rank also grants 1/3/5/7/9% spell hit and increases Lightning Bolt damage by 3/6/9/12/15% per stack. Nov 10 hotfix: every rank reduces cast time and Mana cost by 20% per stack (was 4/8/12/16/20%). It activates about 6/7/8/9/10 times per minute by rank (was 20 at every rank). The tooltip shows that chance from main-hand weapon speed. With 5 points, a 3.6 speed weapon reads 60% and a 2.0 speed weapon reads 33%.",
        "src": [
         "https://wowforevertalents.com/shaman/",
         "https://news.blizzard.com/en-us/article/24302097/world-of-warcraft-forever-class-deep-dives-mage-and-shaman",
-        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-10-2026"
+        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-10-2026",
+        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-8-2026",
+        "https://wago.tools/db2/Spell?build=1.60.1.71346&filter[ID]=exact:408498"
        ]
       },
       {
@@ -7818,14 +7855,17 @@
        "col": 4,
        "max": 3,
        "ranks": [
-        "While in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 1 additional base Armor per level and another 0.67 base Armor for each point of defense skill beyond five times your level. This amount can be further increased by multipliers from those forms.",
-        "While in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 2 additional base Armor per level and another 1.33 base Armor for each point of defense skill beyond five times your level. This amount can be further increased by multipliers from those forms.",
-        "While in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 3 additional base Armor per level and another 2.00 base Armor for each point of defense skill beyond five times your level. This amount can be further increased by multipliers from those forms."
+        "While in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 1 additional base Armor per level and another 1.00 base Armor for each point of defense skill beyond five times your level. This amount can be further increased by multipliers from those forms.",
+        "While in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 2 additional base Armor per level and another 2.00 base Armor for each point of defense skill beyond five times your level. This amount can be further increased by multipliers from those forms.",
+        "While in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 3 additional base Armor per level and another 3.00 base Armor for each point of defense skill beyond five times your level. This amount can be further increased by multipliers from those forms."
        ],
        "status": "changed",
        "src": [
         "https://wowforevertalents.com/druid/",
-        "https://news.blizzard.com/en-us/article/24301515/world-of-warcraft-forever-class-deep-dives-hunter-and-druid"
+        "https://news.blizzard.com/en-us/article/24301515/world-of-warcraft-forever-class-deep-dives-hunter-and-druid",
+        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-8-2026",
+        "https://wago.tools/db2/Spell?build=1.60.1.71346&filter[ID]=exact:16929",
+        "https://wowfdb.com/talents/druid/"
        ]
       },
       {
@@ -7919,7 +7959,7 @@
        "col": 2,
        "max": 1,
        "ranks": [
-        "Lacerates the enemy target, making them bleed for 20 damage over 15 sec plus 10% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to 5 times on the same target."
+        "Lacerates the enemy target, making them bleed for 20 damage over 15 sec plus 20% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to 5 times on the same target."
        ],
        "status": "new",
        "req": "savage-fury",
@@ -7929,7 +7969,9 @@
         "https://wowforevertalents.com/patch-notes/",
         "https://www.wowhead.com/forever/news/massive-talent-tree-changes-to-druids-and-paladins-class-tuning-for-wow-forever-383670",
         "https://wowforevertalents.com/druid/",
-        "https://news.blizzard.com/en-us/article/24301515/world-of-warcraft-forever-class-deep-dives-hunter-and-druid"
+        "https://news.blizzard.com/en-us/article/24301515/world-of-warcraft-forever-class-deep-dives-hunter-and-druid",
+        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-8-2026",
+        "https://wago.tools/db2/Spell?build=1.60.1.71346&filter[ID]=exact:1328617"
        ]
       },
       {
@@ -8029,18 +8071,21 @@
        "col": 4,
        "max": 5,
        "ranks": [
-        "Increases your dodge chance by 1%, and gives you a 20% chance to gain 5 Rage each time you dodge.",
-        "Increases your dodge chance by 2%, and gives you a 40% chance to gain 5 Rage each time you dodge.",
-        "Increases your dodge chance by 3%, and gives you a 60% chance to gain 5 Rage each time you dodge.",
-        "Increases your dodge chance by 4%, and gives you a 80% chance to gain 5 Rage each time you dodge.",
-        "Increases your dodge chance by 5%, and gives you a 100% chance to gain 5 Rage each time you dodge."
+        "Increases your dodge chance by 2%, and gives you a 20% chance to gain 5 Rage each time you dodge.",
+        "Increases your dodge chance by 4%, and gives you a 40% chance to gain 5 Rage each time you dodge.",
+        "Increases your dodge chance by 6%, and gives you a 60% chance to gain 5 Rage each time you dodge.",
+        "Increases your dodge chance by 8%, and gives you a 80% chance to gain 5 Rage each time you dodge.",
+        "Increases your dodge chance by 10%, and gives you a 100% chance to gain 5 Rage each time you dodge."
        ],
        "status": "new",
        "src": [
         "https://wowforevertalents.com/patch-notes/",
         "https://www.wowhead.com/forever/news/massive-talent-tree-changes-to-druids-and-paladins-class-tuning-for-wow-forever-383670",
         "https://wowforevertalents.com/druid/",
-        "https://news.blizzard.com/en-us/article/24301515/world-of-warcraft-forever-class-deep-dives-hunter-and-druid"
+        "https://news.blizzard.com/en-us/article/24301515/world-of-warcraft-forever-class-deep-dives-hunter-and-druid",
+        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-8-2026",
+        "https://wago.tools/db2/Spell?build=1.60.1.71346&filter[ID]=exact:417051",
+        "https://wowfdb.com/talents/druid/"
        ]
       },
       {
