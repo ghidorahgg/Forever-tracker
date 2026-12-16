@@ -4,8 +4,8 @@
   "firstLevel": 10,
   "tierPoints": 5,
   "rows": 7,
-  "clientBuild": "1.60.1.71346",
-  "hotfix": "2026-12-08",
+  "clientBuild": "1.60.1.71427",
+  "hotfix": "2026-12-15",
   "rule": "51 points at level 60, one point per level from 10. Five points already in a tree open the next row. A linked talent must be at full rank."
  },
  "classes": [
@@ -158,13 +158,17 @@
        "col": 1,
        "max": 1,
        "ranks": [
-        "A brutal attack that deals 40% weapon damage. Deals an additional 80% weapon damage against Giants, Dragonkin, and mounted targets. Mounted targets are dismounted."
+        "A brutal attack that generates 15 Rage and deals 75% weapon damage. Deals an additional 75% weapon damage against Giants, Dragonkin, mounted targets, and targets with an active Physical damage Absorb effect. Mounted targets are dismounted."
        ],
        "status": "new",
-       "cost": "15 Rage | Melee Range | Instant | 20 sec cooldown | Requires Battle Stance",
+       "cost": "Melee Range | Instant | 15 sec cooldown | Requires Battle Stance",
+       "note": "Spell 1310222 on builds 71346 and 71427 is 75% weapon damage, plus another 75% against Giants, Dragonkin, and mounted targets. The previous site line said 40% and 80%.",
        "src": [
         "https://wowforevertalents.com/warrior/",
-        "https://news.blizzard.com/en-us/article/24301514/world-of-warcraft-forever-class-deep-dives-priest-and-warrior"
+        "https://news.blizzard.com/en-us/article/24301514/world-of-warcraft-forever-class-deep-dives-priest-and-warrior",
+        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-15-2026",
+        "https://wago.tools/db2/Spell?build=1.60.1.71427&filter[ID]=exact:1310222",
+        "https://thott.bot/patch-notes"
        ]
       },
       {
@@ -296,11 +300,16 @@
        "col": 2,
        "max": 1,
        "ranks": [
-        "A vicious strike that deals weapon damage plus 85 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec."
+        "A vicious strike that deals 150% weapon damage plus 85 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec."
        ],
-       "status": "same",
+       "status": "changed",
        "req": "sweeping-strikes",
-       "cost": "30 Rage | Melee Range | Instant | 6 sec cooldown"
+       "cost": "30 Rage | Melee Range | Instant | 6 sec cooldown",
+       "src": [
+        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-15-2026",
+        "https://wago.tools/db2/Spell?build=1.60.1.71427&filter[ID]=exact:12294",
+        "https://thott.bot/patch-notes"
+       ]
       }
      ]
     },
@@ -443,20 +452,24 @@
        "col": 4,
        "max": 5,
        "ranks": [
-        "Gives you a 30% chance to deal 2% increased Physical damage for 12 sec after being the victim of any damaging attack.",
-        "Gives you a 30% chance to deal 4% increased Physical damage for 12 sec after being the victim of any damaging attack.",
-        "Gives you a 30% chance to deal 6% increased Physical damage for 12 sec after being the victim of any damaging attack.",
-        "Gives you a 30% chance to deal 8% increased Physical damage for 12 sec after being the victim of any damaging attack.",
-        "Gives you a 30% chance to deal 10% increased Physical damage for 12 sec after being the victim of any damaging attack."
+        "Gives you a 30% chance to deal 2% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 5% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
+        "Gives you a 30% chance to deal 4% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 10% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
+        "Gives you a 30% chance to deal 6% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 15% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
+        "Gives you a 30% chance to deal 8% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 20% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
+        "Gives you a 30% chance to deal 10% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 25% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec."
        ],
        "status": "changed",
+       "note": "Dec 15 hotfix: the critical-strike Enrage is 5/10/15/20/25% by rank. It replaces a weaker hit-based Enrage only when less than 3 seconds remain. Parsed hotfix tooltips left that percent at 0%.",
        "src": [
         "https://wowforevertalents.com/warrior/",
         "https://news.blizzard.com/en-us/article/24301514/world-of-warcraft-forever-class-deep-dives-priest-and-warrior",
         "https://wowfdb.com/talents/warrior/",
         "https://www.wowhead.com/forever/news/wow-forever-official-development-notes-and-class-tuning-383704",
         "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-november-2/2360696/9",
-        "https://wago.tools/db2/Spell?build=1.60.1.70755"
+        "https://wago.tools/db2/Spell?build=1.60.1.70755",
+        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-15-2026",
+        "https://wago.tools/db2/Spell?build=1.60.1.71427&filter[ID]=exact:12317",
+        "https://thott.bot/patch-notes"
        ]
       },
       {
@@ -687,19 +700,20 @@
        "name": "Iron Will",
        "row": 1,
        "col": 3,
-       "max": 5,
+       "max": 3,
        "ranks": [
-        "Reduces the duration of Stun and Fear effects inflicted on you by 3%.",
-        "Reduces the duration of Stun and Fear effects inflicted on you by 6%.",
-        "Reduces the duration of Stun and Fear effects inflicted on you by 9%.",
-        "Reduces the duration of Stun and Fear effects inflicted on you by 12%.",
+        "Reduces the duration of Stun and Fear effects inflicted on you by 5%.",
+        "Reduces the duration of Stun and Fear effects inflicted on you by 10%.",
         "Reduces the duration of Stun and Fear effects inflicted on you by 15%."
        ],
        "status": "changed",
-       "note": "Deep dive placed Iron Will in Arms row 2. Build 70707 has it in Protection.",
+       "note": "Dec 15 hotfix: 3 ranks at 5/10/15% (was 5 ranks at 3/6/9/12/15%). It stays in Protection row 1. Nothing in the tree requires it.",
        "src": [
         "https://wowforevertalents.com/warrior/",
-        "https://news.blizzard.com/en-us/article/24301514/world-of-warcraft-forever-class-deep-dives-priest-and-warrior"
+        "https://news.blizzard.com/en-us/article/24301514/world-of-warcraft-forever-class-deep-dives-priest-and-warrior",
+        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-15-2026",
+        "https://wago.tools/db2/Spell?build=1.60.1.71427&filter[ID]=exact:12962",
+        "https://thott.bot/patch-notes"
        ]
       },
       {
@@ -1099,11 +1113,11 @@
        "col": 2,
        "max": 5,
        "ranks": [
-        "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 20% chance to gain Mana equal to 50% of the base cost of the spell.",
-        "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 40% chance to gain Mana equal to 50% of the base cost of the spell.",
-        "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 60% chance to gain Mana equal to 50% of the base cost of the spell.",
-        "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 80% chance to gain Mana equal to 50% of the base cost of the spell.",
-        "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 100% chance to gain Mana equal to 50% of the base cost of the spell."
+        "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 20% chance to gain Mana equal to 70% of the base cost of the spell.",
+        "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 40% chance to gain Mana equal to 70% of the base cost of the spell.",
+        "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 60% chance to gain Mana equal to 70% of the base cost of the spell.",
+        "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 80% chance to gain Mana equal to 70% of the base cost of the spell.",
+        "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 100% chance to gain Mana equal to 70% of the base cost of the spell."
        ],
        "status": "changed",
        "req": "reverence",
@@ -1111,7 +1125,10 @@
         "https://wowforevertalents.com/patch-notes/",
         "https://www.wowhead.com/forever/news/massive-talent-tree-changes-to-druids-and-paladins-class-tuning-for-wow-forever-383670",
         "https://wowforevertalents.com/paladin/",
-        "https://news.blizzard.com/en-us/article/24303313/world-of-warcraft-forever-deep-dive-panel-recap"
+        "https://news.blizzard.com/en-us/article/24303313/world-of-warcraft-forever-deep-dive-panel-recap",
+        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-15-2026",
+        "https://wago.tools/db2/Spell?build=1.60.1.71427&filter[ID]=exact:20210",
+        "https://thott.bot/patch-notes"
        ]
       },
       {
@@ -1157,15 +1174,19 @@
        "col": 2,
        "max": 2,
        "ranks": [
-        "Your Holy Shock and Flash of Light critical hits reduce the cast time of your next Holy Light cast within 15 sec by 0.5 sec.",
-        "Your Holy Shock and Flash of Light critical hits reduce the cast time of your next Holy Light cast within 15 sec by 1.0 sec."
+        "Your Holy Shock and Flash of Light critical hits reduce the cast time of your Holy Light by 0.5 sec for 15 sec.",
+        "Your Holy Shock and Flash of Light critical hits reduce the cast time of your Holy Light by 1.0 sec for 15 sec."
        ],
        "status": "new",
+       "note": "Dec 15 hotfix: no charges. The cast-time reduction lasts the full 15 seconds.",
        "src": [
         "https://wowforevertalents.com/patch-notes/",
         "https://www.wowhead.com/forever/news/massive-talent-tree-changes-to-druids-and-paladins-class-tuning-for-wow-forever-383670",
         "https://wowforevertalents.com/paladin/",
-        "https://news.blizzard.com/en-us/article/24303313/world-of-warcraft-forever-deep-dive-panel-recap"
+        "https://news.blizzard.com/en-us/article/24303313/world-of-warcraft-forever-deep-dive-panel-recap",
+        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-15-2026",
+        "https://wago.tools/db2/Spell?build=1.60.1.71427&filter[ID]=exact:426065",
+        "https://thott.bot/patch-notes"
        ]
       },
       {
@@ -1175,11 +1196,11 @@
        "col": 3,
        "max": 1,
        "ranks": [
-        "Swear an Oath to protect target ally for 1 hour, increasing the healing of your Holy Light on them by up to 600, your Flash of Light by up to 175, and your Holy Shock by up to 345. Only one Oath of Light may be sworn by the Paladin at any one time."
+        "Swear an Oath to protect target ally for 1 hour, increasing the healing of your Holy Light on them by up to 600, your Flash of Light by up to 350, and your Holy Shock by up to 600. Only one Oath of Light may be sworn by the Paladin at any one time."
        ],
        "status": "new",
-       "cost": "8% of base mana | 40 yd range | Instant",
-       "note": "Nov 25 hotfix: duration is 1 hour (was 5 min). Dec 7 hotfix: the added healing is about 50% higher. It still scales with level; 600, 175, and 345 are the level-60 tooltip figures.",
+       "cost": "40 yd range | Instant",
+       "note": "Dec 15 hotfix: no mana cost. Level-60 bonuses are 600 Holy Light, 350 Flash of Light, and 600 Holy Shock. Duration stays 1 hour.",
        "src": [
         "https://wowforevertalents.com/patch-notes/",
         "https://www.wowhead.com/forever/news/massive-talent-tree-changes-to-druids-and-paladins-class-tuning-for-wow-forever-383670",
@@ -1188,7 +1209,10 @@
         "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-1-2026",
         "https://wowfdb.com/talents/paladin/",
         "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-8-2026",
-        "https://wago.tools/db2/Spell?build=1.60.1.71346&filter[ID]=exact:1328548"
+        "https://wago.tools/db2/Spell?build=1.60.1.71346&filter[ID]=exact:1328548",
+        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-15-2026",
+        "https://wago.tools/db2/Spell?build=1.60.1.71427&filter[ID]=exact:1328548",
+        "https://thott.bot/patch-notes"
        ]
       },
       {
@@ -1216,7 +1240,7 @@
        "col": 2,
        "max": 1,
        "ranks": [
-        "Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 132 to 142 healing to an ally."
+        "Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 264 to 284 healing to an ally."
        ],
        "status": "changed",
        "cost": "160 Mana | Enemy: 20 yd range | Friendly: 40 yd range | Instant | 10 sec cooldown",
@@ -1224,7 +1248,10 @@
         "https://wowforevertalents.com/paladin/",
         "https://news.blizzard.com/en-us/article/24303313/world-of-warcraft-forever-deep-dive-panel-recap",
         "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-8-2026",
-        "https://wago.tools/db2/Spell?build=1.60.1.71346&filter[ID]=exact:1311606"
+        "https://wago.tools/db2/Spell?build=1.60.1.71346&filter[ID]=exact:1311606",
+        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-15-2026",
+        "https://wago.tools/db2/Spell?build=1.60.1.71427&filter[ID]=exact:1311606",
+        "https://thott.bot/patch-notes"
        ]
       },
       {
@@ -1278,12 +1305,15 @@
        ],
        "status": "new",
        "req": "holy-shock",
-       "cost": "730 Mana | 40 yd range | 1.5 sec cast | 6 sec cooldown",
+       "cost": "585 Mana | 40 yd range | 1.5 sec cast | 6 sec cooldown",
        "src": [
         "https://wowforevertalents.com/patch-notes/",
         "https://www.wowhead.com/forever/news/massive-talent-tree-changes-to-druids-and-paladins-class-tuning-for-wow-forever-383670",
         "https://wowforevertalents.com/paladin/",
-        "https://news.blizzard.com/en-us/article/24303313/world-of-warcraft-forever-deep-dive-panel-recap"
+        "https://news.blizzard.com/en-us/article/24303313/world-of-warcraft-forever-deep-dive-panel-recap",
+        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-15-2026",
+        "https://wago.tools/db2/Spell?build=1.60.1.71427&filter[ID]=exact:1310911",
+        "https://thott.bot/patch-notes"
        ]
       }
      ]
@@ -4043,13 +4073,16 @@
        "col": 3,
        "max": 1,
        "ranks": [
-        "Reduces the cooldown on your Power Word: Shield spell by 4 sec and reduces its mana cost by 15%."
+        "Reduces the cooldown on your Power Word: Shield spell by 4 sec and reduces its mana cost by 60%."
        ],
        "status": "new",
        "req": "improved-power-word-shield",
        "src": [
         "https://wowforevertalents.com/priest/",
-        "https://news.blizzard.com/en-us/article/24301514/world-of-warcraft-forever-class-deep-dives-priest-and-warrior"
+        "https://news.blizzard.com/en-us/article/24301514/world-of-warcraft-forever-class-deep-dives-priest-and-warrior",
+        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-15-2026",
+        "https://wago.tools/db2/Spell?build=1.60.1.71427&filter[ID]=exact:402000",
+        "https://thott.bot/patch-notes"
        ]
       },
       {
@@ -4059,13 +4092,17 @@
        "col": 2,
        "max": 1,
        "ranks": [
-        "Launches a volley of holy light at the target, causing 44 Holy damage to an enemy, or 133 healing to an ally, instantly and every 1 sec for 2 sec."
+        "Launches a volley of holy light at the target, causing 42 Holy damage to an enemy, or 252 healing to an ally, instantly and every 1 sec for 2 sec."
        ],
        "status": "new",
        "cost": "150 Mana | Enemy: 36 yd range | Friendly: 40 yd range | Channeled | 12 sec cooldown",
+       "note": "Dec 15 hotfix doubles Penance's heal base points (126 to 252 on spell 402289). Damage base points stay 42. The previous site line said 44 damage and 133 healing.",
        "src": [
         "https://wowforevertalents.com/priest/",
-        "https://news.blizzard.com/en-us/article/24301514/world-of-warcraft-forever-class-deep-dives-priest-and-warrior"
+        "https://news.blizzard.com/en-us/article/24301514/world-of-warcraft-forever-class-deep-dives-priest-and-warrior",
+        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-15-2026",
+        "https://wago.tools/db2/Spell?build=1.60.1.71427&filter[ID]=exact:402174",
+        "https://thott.bot/patch-notes"
        ]
       },
       {
@@ -4118,14 +4155,18 @@
        "col": 2,
        "max": 1,
        "ranks": [
-        "Infuses the target with power, increasing their spell damage and healing done by 20% for 15 sec."
+        "Infuses the Priest and their target with power, increasing their spell damage and healing done by 20% for 15 sec."
        ],
        "status": "changed",
        "req": "penance",
        "cost": "20% of base mana | 30 yd range | Instant | 3 min cooldown",
+       "note": "Dec 15 hotfix: Power Word: Shield also benefits from Power Infusion. That is not in this tooltip.",
        "src": [
         "https://wowforevertalents.com/priest/",
-        "https://news.blizzard.com/en-us/article/24301514/world-of-warcraft-forever-class-deep-dives-priest-and-warrior"
+        "https://news.blizzard.com/en-us/article/24301514/world-of-warcraft-forever-class-deep-dives-priest-and-warrior",
+        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-15-2026",
+        "https://wago.tools/db2/Spell?build=1.60.1.71427&filter[ID]=exact:10060",
+        "https://thott.bot/patch-notes"
        ]
       }
      ]
@@ -5380,16 +5421,19 @@
        "col": 3,
        "max": 5,
        "ranks": [
-        "Reduces the Mana cost of your healing spells by 1% and improves your chance to hit by 1%.",
-        "Reduces the Mana cost of your healing spells by 2% and improves your chance to hit by 2%.",
-        "Reduces the Mana cost of your healing spells by 3% and improves your chance to hit by 3%.",
-        "Reduces the Mana cost of your healing spells by 4% and improves your chance to hit by 4%.",
-        "Reduces the Mana cost of your healing spells by 5% and improves your chance to hit by 5%."
+        "Reduces the Mana cost of your healing spells by 2% and improves your chance to hit by 1%.",
+        "Reduces the Mana cost of your healing spells by 4% and improves your chance to hit by 2%.",
+        "Reduces the Mana cost of your healing spells by 6% and improves your chance to hit by 3%.",
+        "Reduces the Mana cost of your healing spells by 8% and improves your chance to hit by 4%.",
+        "Reduces the Mana cost of your healing spells by 10% and improves your chance to hit by 5%."
        ],
        "status": "changed",
        "src": [
         "https://wowforevertalents.com/shaman/",
-        "https://news.blizzard.com/en-us/article/24302097/world-of-warcraft-forever-class-deep-dives-mage-and-shaman"
+        "https://news.blizzard.com/en-us/article/24302097/world-of-warcraft-forever-class-deep-dives-mage-and-shaman",
+        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-15-2026",
+        "https://wago.tools/db2/Spell?build=1.60.1.71427&filter[ID]=exact:16179",
+        "https://thott.bot/patch-notes"
        ]
       },
       {
@@ -5556,13 +5600,16 @@
        "col": 3,
        "max": 1,
        "ranks": [
-        "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 88 mana every 3 seconds to group members within 30 yards."
+        "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 110 mana every 3 seconds to group members within 30 yards."
        ],
        "status": "changed",
        "cost": "10 Mana | Instant | 5 min cooldown | Tools: Water Totem",
        "src": [
         "https://wowforevertalents.com/shaman/",
-        "https://news.blizzard.com/en-us/article/24302097/world-of-warcraft-forever-class-deep-dives-mage-and-shaman"
+        "https://news.blizzard.com/en-us/article/24302097/world-of-warcraft-forever-class-deep-dives-mage-and-shaman",
+        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-15-2026",
+        "https://wago.tools/db2/Spell?build=1.60.1.71427&filter[ID]=exact:16190",
+        "https://thott.bot/patch-notes"
        ]
       },
       {
@@ -5601,13 +5648,18 @@
        "col": 3,
        "max": 5,
        "ranks": [
-        "Increases the effectiveness of your healing spells by 2%.",
-        "Increases the effectiveness of your healing spells by 4%.",
-        "Increases the effectiveness of your healing spells by 6%.",
-        "Increases the effectiveness of your healing spells by 8%.",
-        "Increases the effectiveness of your healing spells by 10%."
+        "Increases the effectiveness of your healing spells by 2% and reduces the cast time of Healing Wave and Chain Heal by 0.1 sec.",
+        "Increases the effectiveness of your healing spells by 4% and reduces the cast time of Healing Wave and Chain Heal by 0.2 sec.",
+        "Increases the effectiveness of your healing spells by 6% and reduces the cast time of Healing Wave and Chain Heal by 0.3 sec.",
+        "Increases the effectiveness of your healing spells by 8% and reduces the cast time of Healing Wave and Chain Heal by 0.4 sec.",
+        "Increases the effectiveness of your healing spells by 10% and reduces the cast time of Healing Wave and Chain Heal by 0.5 sec."
        ],
-       "status": "same"
+       "status": "changed",
+       "src": [
+        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-15-2026",
+        "https://wago.tools/db2/Spell?build=1.60.1.71427&filter[ID]=exact:16178",
+        "https://thott.bot/patch-notes"
+       ]
       },
       {
        "id": "riptide",
@@ -5616,24 +5668,27 @@
        "col": 2,
        "max": 1,
        "ranks": [
-        "Heals a friendly target for 445 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%."
+        "Heals a friendly target for 445 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 50%."
        ],
        "status": "new",
        "req": "healing-way",
-       "cost": "245 Mana | 40 yd range | Instant | 12 sec cooldown",
+       "cost": "150 Mana | 40 yd range | Instant | 8 sec cooldown",
        "src": [
         "https://wowforevertalents.com/shaman/",
         "https://news.blizzard.com/en-us/article/24302097/world-of-warcraft-forever-class-deep-dives-mage-and-shaman",
         "https://wowfdb.com/talents/shaman/",
         "https://www.wowhead.com/forever/news/wow-forever-official-development-notes-and-class-tuning-383704",
         "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-november-2/2360696/9",
-        "https://wago.tools/db2/Spell?build=1.60.1.70755"
+        "https://wago.tools/db2/Spell?build=1.60.1.70755",
+        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-15-2026",
+        "https://wago.tools/db2/Spell?build=1.60.1.71427&filter[ID]=exact:408521",
+        "https://thott.bot/patch-notes"
        ]
       }
      ]
     }
    ],
-   "note": "Nov 2 development notes: Lava Burst is removed and Call of Thunder replaces it. Elemental Mastery is renamed Lightning Mastery. Riptide no longer has an initial heal and its cooldown is 12 seconds; the notes describe the mana cost as about 40% lower without an exact number, so the listed mana cost is the previous client value."
+   "note": "Nov 2 development notes: Lava Burst is removed and Call of Thunder replaces it. Elemental Mastery is renamed Lightning Mastery. Dec 15 hotfix: Riptide's cooldown is 8 seconds, Chain Heal on its target is 50% stronger, it has an initial tick, and spell power is 20% per tick. The heal line is still 445 over 15 sec. Its mana cost is 150."
   },
   {
    "id": "mage",
@@ -6508,18 +6563,22 @@
        "col": 3,
        "max": 5,
        "ranks": [
-        "Gives your Frostbolt, Frost Blast, and Fingers of Frost empowered Ice Lance spells a 20% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times.",
-        "Gives your Frostbolt, Frost Blast, and Fingers of Frost empowered Ice Lance spells a 40% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times.",
-        "Gives your Frostbolt, Frost Blast, and Fingers of Frost empowered Ice Lance spells a 60% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times.",
-        "Gives your Frostbolt, Frost Blast, and Fingers of Frost empowered Ice Lance spells a 80% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times.",
-        "Gives your Frostbolt, Frost Blast, and Fingers of Frost empowered Ice Lance spells a 100% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times."
+        "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 20% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times. Frostbolt's chance is reduced for ranks with shorter base cast times.",
+        "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 40% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times. Frostbolt's chance is reduced for ranks with shorter base cast times.",
+        "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 60% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times. Frostbolt's chance is reduced for ranks with shorter base cast times.",
+        "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 80% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times. Frostbolt's chance is reduced for ranks with shorter base cast times.",
+        "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 100% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times. Frostbolt's chance is reduced for ranks with shorter base cast times."
        ],
        "status": "changed",
+       "note": "Dec 14 hotfix: Frostbolt's chance scales with cast time versus a max-rank Frostbolt. A 1.5 sec cast is about 50% without Improved Frostbolt, and a 1.0 sec cast is about 40% with it. Builds 71346 and 71427 already omit Frost Blast from this tooltip.",
        "src": [
         "https://wowforevertalents.com/patch-notes/",
         "https://www.wowhead.com/forever/news/massive-talent-tree-changes-to-druids-and-paladins-class-tuning-for-wow-forever-383670",
         "https://wowforevertalents.com/mage/",
-        "https://news.blizzard.com/en-us/article/24302097/world-of-warcraft-forever-class-deep-dives-mage-and-shaman"
+        "https://news.blizzard.com/en-us/article/24302097/world-of-warcraft-forever-class-deep-dives-mage-and-shaman",
+        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-15-2026",
+        "https://wago.tools/db2/Spell?build=1.60.1.71427&filter[ID]=exact:11180",
+        "https://1mw.io/en/news/patch-notes"
        ]
       },
       {
