@@ -156,7 +156,7 @@ export default function App() {
     </section>}
     {tab === 'dungeons' && <DungeonQuests done={st.dq || []} onToggle={toggleDq} />}
     {tab === 'camp' && <section>
-      <p className="lead">Click your group's classes, choose a camp size, then tick the camp features you want. Red means that buff will not stack.</p>
+      <p className="lead">Click your group's classes, choose a camp size, then tick the camp features you want. Red means that buff will not stack. A conflicting camp buff pauses at 0 while the class buff is active and resumes when it expires.</p>
       <Legend announced />
       <div className="card"><h3>Your group's classes</h3><div className="chips">{CLASSES.map(c => <button key={c} className={groupClasses.has(c) ? 'on' : ''} onClick={() => upd({ group: groupClasses.has(c) ? st.group.filter(x => x !== c) : [...st.group, c] })}>{c}</button>)}</div></div>
       <div className="card"><h3>Camp Features <small>{st.camp.length}/{size}</small></h3>
@@ -173,7 +173,7 @@ export default function App() {
     </section>}
     <footer>
       <p>Unofficial fan site, not affiliated with Blizzard. Made for the <a href="https://www.youtube.com/@GhidorahGG" target="_blank" rel="noopener">GhidorahGG YouTube channel</a>.</p>
-      <p>Data from fan sites (<a href="https://wowfdb.com/legacy">wowfdb.com</a>, <a href="https://foreverdb.net/legacy">foreverdb.net</a>, <a href="https://wowforevertalents.com/">wowforevertalents.com</a>), <a href="https://www.wowhead.com/classic">Wowhead Classic</a>, and Blizzard news. Talent tooltips follow client build 1.60.1.71427 and the 15 Dec 2026 hotfixes. Class and talent icons are Blizzard artwork from Wowhead's public icon files. World of Warcraft is a trademark of Blizzard Entertainment, Inc.</p>
+      <p>Data from fan sites (<a href="https://wowfdb.com/legacy">wowfdb.com</a>, <a href="https://foreverdb.net/legacy">foreverdb.net</a>, <a href="https://wowforevertalents.com/">wowforevertalents.com</a>), <a href="https://www.wowhead.com/classic">Wowhead Classic</a>, and Blizzard news. Talent tooltips follow client build 1.60.1.71619 and the 22 Dec 2026 hotfixes. Class and talent icons are Blizzard artwork from Wowhead's public icon files. World of Warcraft is a trademark of Blizzard Entertainment, Inc.</p>
     </footer>
   </div>;
 }

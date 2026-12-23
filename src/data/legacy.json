@@ -1292,13 +1292,14 @@
    "profession": "Skinning",
    "name": "Camp Chair",
    "buff": "+2% crit",
-   "conflict": "Moonkin Aura",
+   "conflict": "Moonkin Aura / Leader of the Pack",
    "conflictClass": "Druid",
    "confidence": "confirmed",
    "sources": [
     "https://news.blizzard.com/en-us/article/24301516/gather-around-the-campfire-in-world-of-warcraft-forever",
     "https://wowfdb.com/camp/",
-    "https://wago.tools/db2/Spell?build=1.60.1.70755"
+    "https://wago.tools/db2/Spell?build=1.60.1.70755",
+    "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-18-2026"
    ]
   },
   {
