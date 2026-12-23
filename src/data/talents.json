@@ -4,8 +4,8 @@
   "firstLevel": 10,
   "tierPoints": 5,
   "rows": 7,
-  "clientBuild": "1.60.1.71427",
-  "hotfix": "2026-12-15",
+  "clientBuild": "1.60.1.71619",
+  "hotfix": "2026-12-22",
   "rule": "51 points at level 60, one point per level from 10. Five points already in a tree open the next row. A linked talent must be at full rank."
  },
  "classes": [
@@ -940,14 +940,15 @@
        "col": 3,
        "max": 5,
        "ranks": [
-        "Increases all damage you deal by 2% while a shield is equipped.",
-        "Increases all damage you deal by 4% while a shield is equipped.",
-        "Increases all damage you deal by 6% while a shield is equipped.",
-        "Increases all damage you deal by 8% while a shield is equipped.",
-        "Increases all damage you deal by 10% while a shield is equipped."
+        "Increases all Physical damage you deal by 2% while a shield is equipped.",
+        "Increases all Physical damage you deal by 4% while a shield is equipped.",
+        "Increases all Physical damage you deal by 6% while a shield is equipped.",
+        "Increases all Physical damage you deal by 8% while a shield is equipped.",
+        "Increases all Physical damage you deal by 10% while a shield is equipped."
        ],
        "status": "changed",
        "src": [
+        "https://wowforevertalents.com/patch-notes/",
         "https://wowforevertalents.com/warrior/",
         "https://news.blizzard.com/en-us/article/24301514/world-of-warcraft-forever-class-deep-dives-priest-and-warrior"
        ]
@@ -5857,7 +5858,7 @@
        "col": 4,
        "max": 1,
        "ranks": [
-        "Blasts the target with energy, dealing 34 to 38 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application."
+        "Blasts the target with energy, dealing 37 to 43 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application."
        ],
        "status": "new",
        "cost": "15% of base mana | 30 yd range | 1.5 sec cast",
@@ -5925,12 +5926,13 @@
        "col": 4,
        "max": 1,
        "ranks": [
-        "Launches a projectile of pure Arcane energy at the enemy target, causing 122 to 146 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana."
+        "Launches a projectile of pure Arcane energy at the enemy target, causing 146 to 174 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana."
        ],
        "status": "new",
        "req": "arcane-blast",
        "cost": "140 Mana | 30 yd range | 3.5 sec cast | 6 sec cooldown",
        "src": [
+        "https://wowforevertalents.com/patch-notes/",
         "https://wowforevertalents.com/mage/",
         "https://news.blizzard.com/en-us/article/24302097/world-of-warcraft-forever-class-deep-dives-mage-and-shaman"
        ]
@@ -6131,11 +6133,12 @@
        "col": 3,
        "max": 1,
        "ranks": [
-        "Hurls an immense fiery boulder that causes 101 to 131 Fire damage and an additional 44 Fire damage over 12 sec."
+        "Hurls an immense fiery boulder that causes 111 to 145 Fire damage and an additional 44 Fire damage over 12 sec."
        ],
        "status": "changed",
        "cost": "125 Mana | 35 yd range | 6 sec cast",
        "src": [
+        "https://wowforevertalents.com/patch-notes/",
         "https://wowforevertalents.com/mage/",
         "https://news.blizzard.com/en-us/article/24302097/world-of-warcraft-forever-class-deep-dives-mage-and-shaman"
        ]
